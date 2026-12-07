@@ -34,3 +34,11 @@ li{margin:0 0 8px}
 footer{margin-top:26px;color:var(--ink2);font-size:14px;line-height:1.7}
 @media(min-width:768px){body{font-size:18px}.wrap{padding:40px 32px 72px}.card{padding:40px 40px}h1{font-size:34px}}
 @media(max-width:420px){h1{font-size:26px}.prices li{flex-direction:column;gap:2px}.prices .p{white-space:normal}}
+.sample{background:#FBF7F4;border-radius:12px;padding:16px 18px;margin:0 0 14px}
+.sample p{margin:0 0 10px}
+.sample .en{direction:ltr;text-align:left;font-size:16px;color:var(--ink2)}
+table.sample-table{width:100%;border-collapse:collapse;font-size:15px;margin:0 0 14px}
+table.sample-table th,table.sample-table td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:right}
+table.sample-table th{font-weight:600;color:var(--ink2);font-size:14px}
+table.sample-table td.num{color:var(--teal);white-space:nowrap}
+@media(max-width:420px){table.sample-table{font-size:13px}table.sample-table th,table.sample-table td{padding:8px 3px}}
