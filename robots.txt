@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bayanstudio.github.io/sitemap.xml
+Sitemap: https://bayanstudio-eg.github.io/sitemap.xml
