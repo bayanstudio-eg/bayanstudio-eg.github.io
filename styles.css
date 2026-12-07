@@ -1,0 +1,36 @@
+:root{--bg:#F4EFEC;--card:#FFFFFF;--ink:#2A2521;--ink2:#6B625B;--teal:#2F7D79;--line:#E7DFD8;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Arabic","Segoe UI","Noto Naskh Arabic","Noto Sans Arabic",Tahoma,Arial,sans-serif;font-size:17px;line-height:1.8}
+.wrap{max-width:760px;margin:0 auto;padding:24px 20px 56px}
+header.site{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 20px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:8px}
+header.site .brand{font-size:26px;font-weight:700;letter-spacing:.2px;text-decoration:none;color:var(--ink)}
+header.site nav{display:flex;flex-wrap:wrap;gap:16px;font-size:15px}
+header.site nav a{color:var(--ink2);text-decoration:none;padding:6px 0}
+header.site nav a:hover,header.site nav a[aria-current]{color:var(--ink);border-bottom:1px solid var(--ink)}
+.card{background:var(--card);border-radius:18px;padding:28px 24px;margin-top:24px}
+h1{font-size:30px;line-height:1.35;margin:0 0 10px;font-weight:700}
+.fact{color:var(--teal);font-size:16px;margin:0 0 16px}
+h2{font-size:20px;margin:34px 0 10px;font-weight:700}
+p{margin:0 0 14px}
+.lead{color:var(--ink2)}
+ul,ol{margin:0 0 14px;padding-inline-start:22px}
+li{margin:0 0 8px}
+.prices{list-style:none;margin:0 0 14px;padding:0}
+.prices li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.prices li:last-child{border-bottom:0}
+.prices .n{display:block;font-weight:600}
+.prices .d{display:block;color:var(--ink2);font-size:15px}
+.prices .p{color:var(--teal);white-space:nowrap;font-weight:600}
+.note{background:#FBF7F4;border-inline-start:3px solid var(--teal);padding:14px 16px;border-radius:10px;margin:16px 0}
+.note strong{display:block;margin-bottom:6px}
+.services{list-style:none;padding:0;margin:0}
+.services li{border-bottom:1px solid var(--line);padding:14px 0}
+.services li:last-child{border-bottom:0}
+.services a{color:var(--ink);text-decoration:none;font-weight:600;font-size:18px}
+.services a:hover{text-decoration:underline}
+.services span{display:block;color:var(--ink2);font-size:15px;margin-top:4px}
+.mail{direction:ltr;unicode-bidi:embed;font-weight:600}
+footer{margin-top:26px;color:var(--ink2);font-size:14px;line-height:1.7}
+@media(min-width:768px){body{font-size:18px}.wrap{padding:40px 32px 72px}.card{padding:40px 40px}h1{font-size:34px}}
+@media(max-width:420px){h1{font-size:26px}.prices li{flex-direction:column;gap:2px}.prices .p{white-space:normal}}
